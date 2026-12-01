@@ -2,7 +2,7 @@
    EINSTELLUNGEN – hier die E-Mail-Adresse eintragen,
    an die das Kontaktformular gesendet wird.
    ============================================================ */
-var KONTAKT_EMAIL = "kontakt@mf-atlasglobal.com";
+var KONTAKT_EMAIL = "info@mf-atlasglobal.com";
 
 /* Zähler-Animation der Kennzahlen (z. B. "+120 verschiffte Container") */
 (function () {
